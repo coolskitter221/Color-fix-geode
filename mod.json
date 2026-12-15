@@ -1,0 +1,61 @@
+{
+  "geode": "5.9.0",
+  "gd": {
+    "win": "2.2081",
+    "android": "2.2081",
+    "mac": "2.2081",
+    "ios": "2.2081"
+  },
+  "id": "coolskitter221.color-fix-geode",
+  "name": "Color Fix",
+  "version": "v1.1.0",
+  "developer": "coolskitter221",
+  "description": "Blocks color-altering shader effects so levels show their original colors, with an optional True Tone style warm tint.",
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "name": "Enabled",
+      "description": "Master switch for the color fix.",
+      "default": true
+    },
+    "block-grayscale": {
+      "type": "bool",
+      "name": "Block Grayscale",
+      "default": true
+    },
+    "block-sepia": {
+      "type": "bool",
+      "name": "Block Sepia",
+      "default": true
+    },
+    "block-invert": {
+      "type": "bool",
+      "name": "Block Invert",
+      "default": true
+    },
+    "block-hue": {
+      "type": "bool",
+      "name": "Block Hue Shift",
+      "default": true
+    },
+    "block-edit-color": {
+      "type": "bool",
+      "name": "Block Edit Color",
+      "default": true
+    },
+    "true-tone": {
+      "type": "bool",
+      "name": "True Tone Tint",
+      "description": "Adds a warm white-point tint like Apple's True Tone. Applies when a level starts.",
+      "default": false
+    },
+    "true-tone-warmth": {
+      "type": "float",
+      "name": "True Tone Warmth",
+      "description": "How warm the tint is.",
+      "default": 0.3,
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}
